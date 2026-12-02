@@ -1,5 +1,5 @@
 # 规则名称: AI
-# 规则统计: 109
+# 规则统计: 110
 
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -37,6 +37,7 @@ DOMAIN,notebooklm.google.com
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,openaiapi-site.azureedge.net
 DOMAIN,pplx-res.cloudinary.com
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,sydney.bing.com
 DOMAIN,www.bing.com
